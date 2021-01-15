@@ -9,4 +9,18 @@ This is **first** _paragraph_ of my assignment
 
 ![Another image](https://github.com/deerajrayar1707/demo100/blob/main/justin-kauffman-lbybdXUYWRs-unsplash.jpg?raw=true)
 
+* item1
+* item2
+
+1. one 
+1. two
+
+
+
+|Roll no|Name|Marks|
+|---|---|---|
+|1|X|15|
+|2|Y|20|
+
+
 
